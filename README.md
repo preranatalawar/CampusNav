@@ -1,4 +1,4 @@
-### **CampusNav – Short Summary**
+### **CampusNav**
 
 **CampusNav** is a cloud-based indoor navigation system designed to help students, faculty, and visitors find classrooms, labs, offices, and facilities inside a campus.
 
